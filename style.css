@@ -1,0 +1,116 @@
+/* Genel ayarlar */
+body {
+  background-color: rosepink;   /* Sayfa arka planı mavi */
+  color: magenta;               /* Yazılar koyu mavi */
+  font-family: Arial, sans-serif; /* Yazı tipi Arial */
+}
+ /* 🎨 Genel ayarlar */
+body {
+  background-color: #fce4ec; /* her zaman pembe */
+  color: #333;               
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+/* Başlık */
+h1 {
+  color: #d81b60; /* koyu pembe */
+  font-size: 36px;
+  text-align: center;
+}
+
+/* Alt başlıklar */
+h2 {
+  color: #880e4f;
+  font-size: 24px;
+  margin-top: 20px;
+}
+
+/* Paragraflar */
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Linkler */
+a {
+  color: #1565c0;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Listeler */
+ul, ol {
+  margin-left: 20px;
+  padding-left: 10px;
+}
+
+/* 📱 Mobil uyum (768px ve altı ekranlar için) */
+@media (max-width: 768px) {
+  body {
+    font-size: 18px; /* yazılar biraz daha büyük */
+  }
+
+  h1 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  p {
+    font-size: 16px;
+    text-align: center; /* paragraflar ortalansın */
+  }
+
+  ul, ol {
+    font-size: 16px;
+  }
+}
+/* 🎨 Header menü */
+header {
+  background-color: #d81b60; /* koyu pembe */
+  padding: 10px 0;
+  position: sticky; /* sayfa kaydırıldığında yukarıda sabit kalır */
+  top: 0;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none; /* madde işaretlerini kaldır */
+  display: flex; /* yan yana sıralansın */
+  justify-content: center; /* ortala */
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white; 
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* 📱 Mobilde menü alt alta gelsin */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+}
